@@ -1,0 +1,14 @@
+Ali Sadeghi Trading Pro v2.4.2 — FULL ANDROID STUDIO PROJECT
+
+محتویات:
+- پروژه ریشه Gradle و ماژول کامل app
+- فایل‌های Kotlin و منابع Android
+- نمودار بازسازی‌شده با لایه‌های اندیکاتور و پنجره اسیلاتورها
+- موتور اسکن ۱۰۰ بازار برتر نوبیتکس با گزارش تشخیصی
+- تایم‌فریم‌های اسکن مشترک 5m / 15m / 1h (قابل تغییر در تنظیمات)
+- سرویس پایش پس‌زمینه و اعلان‌های سیگنال
+- workflow ساخت APK در GitHub Actions
+- راهنماها و changelog فارسی
+
+نسخه Android: versionCode 8 / versionName 2.4.2-chart-signal-fix
+وضعیت: منطق IndicatorEngine و AlertsEngine به‌صورت مستقل با Kotlin کامپایل شده؛ APK نهایی باید در GitHub Actions ساخته و تأیید شود.
